@@ -1,0 +1,7 @@
+TestName,Status,StartTime,EndTime,ExecutionTime(ms),ErrorMessage\nWebTestSuite,FAILED,2025-11-11T01:07:27.166756,null,null,Web test suite failed: Could not start a new session. Response code 500. Message: session not created: This version of ChromeDriver only supports Chrome version 142
+Current browser version is 141.0.7390.123 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe 
+Host info: host: 'PRAGATHI'; ip: '192.168.0.107'
+Build info: version: '4.14.1'; revision: '03f8ede370'
+System info: os.name: 'Windows 11'; os.arch: 'amd64'; os.version: '10.0'; java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null; newSession {capabilities=[Capabilities {browserName: chrome; goog:chromeOptions: {args: [--no-sandbox; --disable-dev-shm-usage; --disable-gpu; --window-size=1920;1080]; extensions: []}}]}]\n
